@@ -1,4 +1,6 @@
 CHANGELOG
+- pingwarncustommsg added 
+- welcomewithname either sends welcome to serverdesc, name, motd or just motd 
 - timestamp for console commands 
 - cross compatibility 
 - sendprivs command now works with master and admin 
