@@ -1,0 +1,65 @@
+## README
+We hope you enjoy the modification. A full documentation is included here.
+
+if you still need help, email: gscottmalibu@gmail.com, or join #QServ @ irc.gamesurge.net.
+
+###OVERVIEW
+QServ is a standalone server modification for Cube 2: Sauerbraten. It is completely compatible with Mac OSX and Linux. There are no Windows binaries but you can attempt to build from the source code. All of the server commands are written strictly in C++ 11 and C for compatibility and optimization, to update the code of the engine and remain mean, clean and capable. All of the commands are separated into a separate QCom.cpp file for optimization. There is an advanced command handling system with little load on N_TEXT and the server. It is very simple to create your own command. Simply add a command in QCom.cpp and add it to the header QCom.h, QServ does the rest. The command handler has argument handling, safety checking, and much more. Tests have shown that QServ uses less than approximately 1% of your CPU. Also, there is absolutely no latency on home connections (0 ping). This is because the mod has stayed up to date with eihrul's latest changes to the Sauerbraten engine without causing bugs. The IRC bot is still in development and can be enabled or disabled in the server-init.cfg with the ircignore command. Notable features are the smartbot IRC bot and #smartbot command which allow weather results by city, calculator results, dictionary results, translation, linking and much more. More notable features that set QServ apart from all of the other mods are its longshot and up close kill detection, its very small size, ease of use, and small memory usage. QServ does not use databases to store information to keep it super fast.
+
+###DOWNLOAD
+Github offers a zip (link below) or you can git clone the repository from the command line
+
+Direct Download link: https://codeload.github.com/deathstar/QServCollect/zip/master
+
+Command line: `git clone https://github.com/deathstar/QServCollect`
+
+###REQUIREMENTS
+
+**MAC OSX**
+
+- xCode: Go to the App Store and download "xCode," or visit: https://developer.apple.com/xcode/download/
+
+- Command Line tools: run: `xcode-select --install` from Terminal after xCode is installed
+
+- Cmake: https://cmake.org/download/
+
+**LINUX/WINDOWS**
+
+- Cmake: https://cmake.org/download/
+
+###CONFIGURATION
+- Configure general attributes in server-init.cfg
+- Configure authkeys in users.cfg
+- Flagruns are stored in flagruns.cfg 
+Note: you may want to type: "chmod 777 flagruns.cfg" from command line if flagruns aren’t writing (to allow QServ to write the flagruns to the file)
+
+###QUICK SETUP
+- download QServ from https://codeload.github.com/deathstar/QServCollect/zip/master
+- place the QServCollect folder on your Desktop
+- change directories into it: `cd Desktop/QServCollect`
+- Run the check make command: `cmake .`
+- Run the make command: `make`
+- Run the start server command: `./qserv` or `nohup ./qserv &` for a background server
+- Press Control-C to stop, or use `top` then `kill PID` to kill a background server
+
+###TROUBLESHOOTING
+
+"command not found: cmake .": cmake is not installed, see below 
+
+"make: *** No targets specified and no makefile found.  Stop.": the cmake . command was not issued before make
+
+"library not found GeoIP": GeoIP is not installed for some reason, download http://dev.maxmind.com/geoip/legacy/geolite/
+
+"No such file or directory": you are changing directories into an invalid folder, make sure QServCollect is the name
+
+"Segmentation fault: 11" on launch: wait for IRC to start! Retry the launch (it will work the second time). 
+
+"Segmentation fault" at a random time after launch: contact DeathStar @ gscottmalibu@gmail.com
+
+QServ IRC not working (incompatable client): Retry the launch (it will work the second time).
+
+QServ IRC not launching at all (excess flood): you either restarted the server too much or flooded IRC, time will fix.
+
+If you are experiencing issues with IRC, simply use the "ircignore 1" command in the server-init.cfg to disable it.
+
+No such file or directory "GeoIP.h": geoIP come precompiled w/ dat, this means some GeoIP file is missing, most likely your download was corrupt.
