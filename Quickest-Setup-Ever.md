@@ -15,10 +15,18 @@
 
 `cd Desktop/QServCollect-master`
 
-- Run the cmake command: `cmake .` or select the QServCollect folder from the CMake GUI
+- Run the cmake command: (or select the QServCollect folder from the CMake GUI)
 
-- Run the make command: `make`
+`cmake .`
 
-- Run the start server command: `./qserv` or `nohup ./qserv &` for a background server
+- Run the make command: 
+
+`make`
+
+- Run the start server command: 
+
+`./qserv` 
+
+ `nohup ./qserv &` for a background server
 
 - Press Control-C to stop, or use `top` then `kill PID` to kill a background server
