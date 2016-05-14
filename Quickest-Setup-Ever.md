@@ -3,8 +3,8 @@
 - Make (should come standard with Linux/Mac OSX or xCode)
 
 ###QUICK SETUP
-- Download QServ by [clicking here](https://codeload.github.com/deathstar/QServCollect/zip/master) or use 
-`git clone https://github.com/deathstar/QServCollect.git` from the command line
+- Download QServ by [clicking here](https://codeload.github.com/deathstar/QServCollect/zip/master) 
+`git clone https://github.com/deathstar/QServCollect.git` for command line applications
 - unzip QServCollect-master.zip (if you have to)
 - place the QServCollect-master folder on your Desktop 
 - From command line, change directories into it: `cd Desktop/QServCollect`
