@@ -15,7 +15,7 @@
 
 `cd Desktop/QServCollect-master`
 
-- Run the check make command: `cmake .` or select the QServCollect folder from the CMake GUI
+- Run the cmake command: `cmake .` or select the QServCollect folder from the CMake GUI
 
 - Run the make command: `make`
 
