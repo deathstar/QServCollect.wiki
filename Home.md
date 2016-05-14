@@ -1,5 +1,5 @@
 ## README
-QServ is smaller than all other Cube: 2 Sauerbraten server mods with the GeoIP, IRC, Zlib and other libraries included. Just download cmake, and QServ, run cmake .; make; ./qserv and QServ is downloaded, up and running.
+QServ is smaller than all other Cube: 2 Sauerbraten server mods with the GeoIP & zlib included. It is meant to be super easy to download and install. An install can take less than a couple minutes. I'm always willing to help. Drop me a line and i'll even set up a server for you.
 
 if you still need help, email: gscottmalibu@gmail.com, or join #QServ @ irc.gamesurge.net.
 
