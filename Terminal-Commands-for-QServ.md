@@ -38,7 +38,7 @@ Issue `qclone` to download qserv with git, otherwise get it from the website
 
 8) If this worked, you will have changed directories to QServCollect and should see "Users-MacBook-Pro:QServCollect"
 
-[TROUBLESHOOTING]: make sure you are in the directory just before desktop, use "cd .." to go back a directory
+[TROUBLESHOOTING]: make sure you are in the directory just before desktop, use `"cd .."` to go back a directory
 
 9) type: `qcmake;qmake`
 
