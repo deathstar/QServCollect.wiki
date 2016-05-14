@@ -11,9 +11,7 @@
 
 1. place the QServCollect-master folder on your Desktop 
 
-1. Open command line (terminal) and, change directories into QServ: 
-
-`cd Desktop/QServCollect-master`
+1. Open command line and type: `cd Desktop/QServCollect-master`
 
 1. Run the cmake command (or select the QServCollect folder from the CMake GUI): `cmake .`
 
