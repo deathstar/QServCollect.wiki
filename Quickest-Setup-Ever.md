@@ -5,7 +5,8 @@
 ###QUICK SETUP
 - Download QServ by [clicking here](https://codeload.github.com/deathstar/QServCollect/zip/master) or use 
 `git clone https://github.com/deathstar/QServCollect.git` from the command line
-- place the QServCollect-master folder on your Desktop (unzip QServCollect-master.zip if you have to)
+- place the QServCollect-master folder on your Desktop 
+(unzip QServCollect-master.zip if you have to)
 - From command line, change directories into it: `cd Desktop/QServCollect`
 - From command line, run the check make command: `cmake .`
 - From command line, run the make command: `make`
