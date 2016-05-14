@@ -1,4 +1,5 @@
 CHANGELOG
+- color interface changed from grey to white
 - pingwarncustommsg added 
 - welcomewithname either sends welcome to serverdesc, name, motd or just motd 
 - timestamp for console commands 
