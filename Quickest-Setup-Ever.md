@@ -25,8 +25,12 @@
 
 - Run the start server command: 
 
-`./qserv` 
+`./qserv` for a live log 
 
  `nohup ./qserv &` for a background server
 
-- Press Control-C to stop, or use `top` then `kill PID` to kill a background server
+- Press Control-C to stop, or use 
+
+`top` then 
+
+`kill PID` to kill a background server
