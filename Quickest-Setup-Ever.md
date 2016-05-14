@@ -17,7 +17,7 @@
 
 1. Run the make command: `make`
 
-1. Run the start server command: `./qserv` for a live log, `nohup ./qserv &` for background running
+1. Run the start server command: `./qserv` for a live log, `nohup ./qserv &` for background
 
 - Press Control-C to stop, or use `top` then `kill PID` to kill a background server
 
