@@ -11,12 +11,12 @@
 
 - place the QServCollect-master folder on your Desktop 
 
-- From command line, change directories into it: `cd Desktop/QServCollect`
+- Open command line (terminal) and, change directories into QServ: `cd Desktop/QServCollect`
 
-- From command line, run the check make command: `cmake .` or select the QServCollect folder from the CMake GUI
+- Run the check make command: `cmake .` or select the QServCollect folder from the CMake GUI
 
-- From command line, run the make command: `make`
+- Run the make command: `make`
 
-- From command line, run the start server command: `./qserv` or `nohup ./qserv &` for a background server
+- Run the start server command: `./qserv` or `nohup ./qserv &` for a background server
 
-- In command line, Press Control-C to stop, or use `top` then `kill PID` to kill a background server
+- Press Control-C to stop, or use `top` then `kill PID` to kill a background server
