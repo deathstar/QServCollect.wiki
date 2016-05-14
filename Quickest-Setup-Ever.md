@@ -7,17 +7,17 @@
 
 - `git clone https://github.com/deathstar/QServCollect.git` for command line
 
-1. unzip QServCollect-master.zip (if you have to)
+2. unzip QServCollect-master.zip (if you have to)
 
-1. place the QServCollect-master folder on your Desktop 
+3. place the QServCollect-master folder on your Desktop 
 
-1. Open command line and type: `cd Desktop/QServCollect-master`
+4. Open command line and type: `cd Desktop/QServCollect-master`
 
-1. Run the cmake command (or select the QServCollect folder from the CMake GUI): `cmake .`
+5. Run the cmake command (or select the QServCollect folder from the CMake GUI): `cmake .`
 
-1. Run the make command: `make`
+6. Run the make command: `make`
 
-1. Run the start server command: `./qserv` for a live log, `nohup ./qserv &` for background
+7. Run the start server command: `./qserv` for a live log, `nohup ./qserv &` for background
 
 - Press Control-C to stop, or use `top` then `kill PID` to kill a background server
 
