@@ -3,19 +3,19 @@
 - Make (should come standard with Linux/Mac OSX or xCode)
 
 ###QUICK SETUP
-1. Download QServ by [clicking here](https://codeload.github.com/deathstar/QServCollect/zip/master) 
+1 ) Download QServ by [clicking here](https://codeload.github.com/deathstar/QServCollect/zip/master) 
 
 - `git clone https://github.com/deathstar/QServCollect.git` for command line
 
-2. place the QServCollect-master folder on your Desktop 
+2 ) place the QServCollect-master folder on your Desktop 
 
-3. Open command line and type: `cd Desktop/QServCollect-master`
+3 ) Open command line and type: `cd Desktop/QServCollect-master`
 
-4. Run the cmake command (or select the QServCollect folder from the CMake GUI): `cmake .`
+4 ) Run the cmake command (or select the QServCollect folder from the CMake GUI): `cmake .`
 
-5. Run the make command: `make`
+5 ) Run the make command: `make`
 
-6. Run the start server command: `./qserv` for a live log, `nohup ./qserv &` for background
+6 ) Run the start server command: `./qserv` for a live log, `nohup ./qserv &` for background
 
 - Press Control-C to stop, or use `top` then `kill PID` to kill a background server
 
