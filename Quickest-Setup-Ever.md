@@ -3,7 +3,7 @@
 - Make (should come standard with Linux/Mac OSX or xCode)
 
 ###QUICK SETUP
-1. Download QServ by [clicking here](https://codeload.github.com/deathstar/QServCollect/zip/master) 
+0. Download QServ by [clicking here](https://codeload.github.com/deathstar/QServCollect/zip/master) 
 
 - `git clone https://github.com/deathstar/QServCollect.git` for command line
 
