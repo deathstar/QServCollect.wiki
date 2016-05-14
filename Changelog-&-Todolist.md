@@ -43,6 +43,7 @@ CHANGELOG
 - teamkills clear on change map to avoid kicking for regencapture modes 
 - banlist fixed and optimized 
 - you can hide and disable the annoying "client disconnect because: ip is banned" message, use serverdisconnectmsg 0 in server-init.cfg 
+- give github collaboration access to helpful people
 
 TODO
 - list ip bans 
