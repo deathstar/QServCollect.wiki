@@ -13,7 +13,7 @@
 
 - Open command line (terminal) and, change directories into QServ: 
 
-`cd Desktop/QServCollect`
+`cd Desktop/QServCollect-master`
 
 - Run the check make command: `cmake .` or select the QServCollect folder from the CMake GUI
 
