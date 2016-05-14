@@ -27,7 +27,7 @@ Command line: `git clone https://github.com/deathstar/QServCollect`
 
 **LINUX/WINDOWS**
 
-- Cmake: https://cmake.org/download/
+- Cmake: [https://cmake.org/download/]((download a binary client))
 
 ###Configuration
 - Configure general attributes in server-init.cfg
