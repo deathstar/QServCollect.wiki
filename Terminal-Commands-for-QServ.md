@@ -40,7 +40,7 @@ Issue `qclone` to download qserv with git, otherwise get it from the website
 
 [TROUBLESHOOTING]: make sure you are in the directory just before desktop, use `"cd .."` to go back a directory
 
-9) type: `qcmake;qmake`
+9) type: `qcmake;qcompile`
 
 10) if this worked, you will have compiled QServ sucesfully! You are ready to configure in server-init.cfg and start
 
