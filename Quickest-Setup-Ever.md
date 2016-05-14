@@ -5,7 +5,7 @@
 ###QUICK SETUP
 1. Download QServ by [clicking here](https://codeload.github.com/deathstar/QServCollect/zip/master) 
 
-1. `git clone https://github.com/deathstar/QServCollect.git` for command line applications
+1. `git clone https://github.com/deathstar/QServCollect.git` for command line
 
 1. unzip QServCollect-master.zip (if you have to)
 
