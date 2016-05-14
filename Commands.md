@@ -37,3 +37,6 @@
 * words
 * olangfilter
 * and many more…
+
+Suggestions?
+- [report a bug/leave a suggestion](https://github.com/deathstar/QServCollect/issues)
