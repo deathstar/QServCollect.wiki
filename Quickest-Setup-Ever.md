@@ -7,7 +7,7 @@
 
 - `git clone https://github.com/deathstar/QServCollect.git` for command line
 
-2. unzip QServCollect-master.zip (if you have to)
+- unzip QServCollect-master.zip (if you have to)
 
 3. place the QServCollect-master folder on your Desktop 
 
