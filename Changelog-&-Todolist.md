@@ -1,0 +1,85 @@
+CHANGELOG
+- timestamp for console commands 
+- cross compatibility 
+- sendprivs command now works with master and admin 
+- geoip no longer returns weird locations, and has a unknown location handler
+- kill command added
+- intermission best stats 
+- help command reformatted 
+- getversion reformatted 
+- flagruns 
+- GeoIP City geolite
+- motd reformat 
+- server-init.cfg motd reformat 
+- info command fixed 
+- serverclose now initializes properly 
+- default game speed added
+- irc only echoes if it is enabled for ECHO_NOCOLOR and ECHO_IRC
+- editmode map title no longer causes msg error 
+- togglelockspec carries on reconnect
+- votedmapsucks carries on reconnect
+- linux command handlers segfault fix (15 commands needed handling)
+- full command arguments now displayed to console on command issuing 
+- addgban cleanup
+- geoip cleanup
+- threading fix allows server to run independently from IRC without stopping
+- teamkillkickreset on kick 
+- team kills shrink on change map (good for regen based modes to avoid kick for high accidental team kill amounts)
+- map sucks votes clear on change map 
+- removed banlist and added ban by ip function
+- added clearpban function
+- added serverdisconnectmsg and serverconnectmsg to enable/disable the SERVER FULL and IP BANNED messages
+- localhost handler for geoip, no more localhost seg fault (192.168.1.0-192.168.1.22 + 127.0.0.1)
+- switched irc network to irc.espclan.eu because gamesurge kicks for excess flood and causes hang/crash
+- longshot with gunname 
+- up close shot with gunname 
+- localhost connect seg fault 
+- time/localtime command fixed and updated to show date as well 
+- when client connects echo cn to irc for irc kick command
+- update github
+- add eihrul's changes
+- less if statements checking unnecessary things 
+- fixed map rotation 
+- teamkills clear on change map to avoid kicking for regencapture modes 
+- banlist fixed and optimized 
+- you can hide and disable the annoying "client disconnect because: ip is banned" message, use serverdisconnectmsg 0 in server-init.cfg 
+
+TODO
+- list ip bans 
+- mute/editmute carry on reconnect, fix togglelockspec, votedmapsucks carry on recon
+- eihruls ipban 
+- info command tells client connect time 
+- name reservation, account creation 
+- intermission map voting 
+- global player rankings
+- multikillmsg fix 
+- custom racemode addition 
+- zombie mode addition 
+- new modes
+- xml or node.js web push stats (get bot)
+- integration of verification key system 
+- anticheat client with awesome features
+- root user with set password in server-init next to adminpass
+- commands for customization weapon types, armor types, game times, etc for root
+- allow variable modification for snow, map and skybox changes for root
+- allow modification of maxhealth and maxammo for root
+- stop server gracefully command for root user
+- delgban command for root
+- graceful restart command for root
+- debug enabled calling for root 
+- setmaxhealth/ammo 
+- alternative modes 
+- name protection 
+- dos protection from ENET send packets
+- name instead of cn
+- local time by GeoIP loc
+- banlist w/ options and time (forcespec/forcemute/noconnect)
+- sql lite implementation for online stats and bandits
+- intermission map vote
+- cubescript integration
+- forced getmap function for server-init or command possibility in init with mapname 
+- info command tells how long client has been connected for 
+- default mode setting, default map, mode rotation (make sure it doesn't cause problems)
+
+Suggestions?
+- [report a bug/leave a suggestion](https://github.com/deathstar/QServCollect/issues)
