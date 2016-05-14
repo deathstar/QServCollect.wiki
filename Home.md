@@ -66,5 +66,5 @@ If you are experiencing issues with IRC, simply use the "ircignore 1" command in
 
 No such file or directory "GeoIP.h": geoIP come precompiled w/ dat, this means some GeoIP file is missing, most likely your download was corrupt.
 
-Suggestions?
+Something not working the way it should?
 - [report a bug/leave a suggestion](https://github.com/deathstar/QServCollect/issues)
