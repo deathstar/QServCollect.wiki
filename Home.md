@@ -30,7 +30,10 @@ Command line: `git clone https://github.com/deathstar/QServCollect`
 - Cmake: [https://cmake.org/download/]((download a binary client))
 
 **UBUNTU**
- - sudo apt-get update && sudo apt-get install build-essential
+
+ - Cmake: [https://cmake.org/download/]((download a binary client))
+ - install Zlib from command line: `sudo apt-get install zlib1g-dev`
+ - update/install compiler: `sudo apt-get update && sudo apt-get install build-essential`
 
 ###Configuration
 - Configure general attributes in server-init.cfg
@@ -68,6 +71,10 @@ QServ IRC not launching at all (excess flood): you either restarted the server t
 If you are experiencing issues with IRC, simply use the "ircignore 1" command in the server-init.cfg to disable it.
 
 No such file or directory "GeoIP.h": geoIP come precompiled w/ dat, this means some GeoIP file is missing, most likely your download was corrupt.
+
+CMAKE ERROR - CXX_DEFAULT_COMPILER NOT FOUND (no compiler set): `sudo apt-get install build-essential`
+
+ZLIB (LIBRARY NOT FOUND): `sudo apt-get install zlib1g-dev`
 
 Something not working the way it should?
 - [report a bug/leave a suggestion](https://github.com/deathstar/QServCollect/issues)
