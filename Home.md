@@ -29,6 +29,9 @@ Command line: `git clone https://github.com/deathstar/QServCollect`
 
 - Cmake: [https://cmake.org/download/]((download a binary client))
 
+**UBUNTU**
+ - sudo apt-get update && sudo apt-get install build-essential
+
 ###Configuration
 - Configure general attributes in server-init.cfg
 - Configure authkeys in users.cfg
