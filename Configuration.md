@@ -1,6 +1,9 @@
-//QServ Server Configuration Script 
+# QServ Server Configuration Script (server-init.cfg)
+This file can be found in the config folder (directory: QServCollect/config/server-init.cfg)
 
-//www.github.com/deathstar/QServCollect
+***
+
+Bold items are part of the recommended configuration process, italicized items are for custom configurations and are not recommended for regular usage. The IRC Bot is in development, please keep it disabled until it is fully functional. 
 
 //Sauerbraten Server
 
@@ -38,19 +41,19 @@
 
 **contactemail** "x90265@gmail.com" //email for when IRC is off
 
-**ircoperators** "DeathStar, Snipy" //sets name of operators for #callops command
+_ircoperators_ "DeathStar, Snipy" //sets name of operators for #callops command
 
-**ircignore** 1 //1 to ignore IRC, 0 to enable 
+**ircignore** 1 //1 to ignore IRC, 0 to enable (This should stay disabled)
 
-**irchost** "irc.gamesurge.net"
+_irchost_ "irc.gamesurge.net"
 
-**ircport** "6667"
+_ircport_ "6667"
 
-**ircchan** "#QServ"
+_ircchan_ "#QServ"
 
-**ircbotname** "qservbot"
+_ircbotname_ "qservbot"
 
-**ircloginpass** "default"
+_ircloginpass_ "default"
 
 //Enable or Disable Master (toggled by the allowmaster command)
 
@@ -279,3 +282,52 @@ teamkillkickreset
 //maximum size a demo is allowed to grow to in megabytes
 
 //_maxdemosize_ 16
+
+***
+
+# QServ Authkey Configuration File (users.cfg)
+This file can be found in the config folder (directory: QServCollect/config/users.cfg)
+
+***
+
+**serverauth** "QServ"
+
+**adduser** DeathStar QServ -5f674d46e050bd908ea401e882e8867f150cee53a3796796 a
+
+**adduser** Someguy QServ -5672a9d43d9113ff51b1465181781b77a65ad0da526191e7 a 
+
+**adduser** pisto QServ -936ce9650134618835a21f846f1b055a289e113b83b9292e a
+
+//Instructions:
+
+//[FOR THIS FILE]
+
+//Use the provided genauthkey software (QServ/config/genauthkey),
+
+//or use the provided /genauthkey -r command in Cube 2. 
+
+//Open terminal and use commands: cd QServ/config/genauthkey; make; ./genauthkey -r 
+
+//This will generate a public and private key pair.
+
+//Use the public key from that pair set in this file below
+
+//(ADDING USERS)
+
+//Add users with the following format: adduser NAME, DOMAIN, PUBLIC KEY, PRIV (a=ADMIN, m=MASTER) 
+
+//**adduser** NAME DOMAIN +PUBLIC-KEY-GOES-HERE a
+
+//Then, set the auth domain with serverauth "DOMAIN". 
+
+//[FOR YOUR CLIENT-SIDE FILE]
+
+//(ADDING PRIVATE KEY)
+
+//Add the following commented line with format: authkey "NAME" "PRIVATE KEY" "DOMAIN"
+
+//in YOUR autoexec.cfg (gamedata/autoexec.cfg) file. You may need to create the autoexec.cfg file.
+
+//_authkey_ "NAME" "PRIVATE-KEY-GOES-HERE" "DOMAIN"
+
+//To claim admin/master, use /auth DOMAIN
