@@ -268,7 +268,8 @@ teamkillkickreset
 **restrictgamespeed** 0
 
 //Automatically record demos every map change 
-autodemo 1 //(enabled by default)
+
+**autodemo** 1 //(enabled by default)
 
 //controls whether admin privs are necessary to record a demo
 
