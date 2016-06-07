@@ -1,4 +1,12 @@
 CHANGELOG
+- GeoIP updated to exclude region numbers
+- GeoIP now gives more accurate location 
+- ping warn number increased to 1500
+- pingwarncustommsg fix 
+- rename command added
+- longshots/close up kills don't issue for bots
+- killing spree messages don't issue for bots
+- autodemo added for automatically recording demos when the match starts
 - color interface changed from grey to white
 - pingwarncustommsg added 
 - welcomewithname either sends welcome to serverdesc, name, motd or just motd 
