@@ -1,4 +1,7 @@
 ## Current 
+
+[View commands in code (live)](https://github.com/deathstar/QServCollect/blob/master/mod/QCom.h)
+
 * me
 * cmd
 * stats
