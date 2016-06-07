@@ -40,6 +40,8 @@
 * tournament - start a tournament on mode/map with a message
 * owords - add to offensive words list
 * olangfilter - turn on/off the offensive language filter
+* login - stored server account statistics
+* logout - logout of account 
 * and many more…
 
 Suggestions?
