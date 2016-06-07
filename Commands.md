@@ -34,11 +34,12 @@
 * invadmin
 * allowmaster
 * kill
+* rename
 
 ## Upcoming
-* tournament 
-* words
-* olangfilter
+* tournament - start a tournament on mode/map with a message
+* owords - add to offensive words list
+* olangfilter - turn on/off the offensive language filter
 * and many more…
 
 Suggestions?
