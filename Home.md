@@ -25,9 +25,11 @@ Command line: `git clone https://github.com/deathstar/QServCollect`
 
 - Cmake: https://cmake.org/download/
 
-**LINUX/WINDOWS**
+**LINUX**
 
 - Cmake: [https://cmake.org/download/]((download a binary client))
+
+- Sqlite: sudo apt-get install libsqlite3-dev
 
 **UBUNTU**
 
