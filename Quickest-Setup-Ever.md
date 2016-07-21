@@ -1,4 +1,4 @@
-****Notice: Mac users, simply download and run [this](http://techmaster.mooo.com/download/QServ-Installer.zip) installer 
+**Notice: Mac users, simply download and run [this](http://techmaster.mooo.com/download/QServ-Installer.zip) installer**
 
 ###REQUIREMENTS 
 - CMake (w/ cmake for command line): https://cmake.org/download/
