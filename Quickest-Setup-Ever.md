@@ -3,6 +3,7 @@
 ###REQUIREMENTS 
 - CMake (w/ cmake for command line): https://cmake.org/download/
 - Make (should come standard with Linux/Mac OSX or xCode)
+
 see the wiki homepage for detailed instructions on how to install cmake and required dependencies on mac/linux.
 
 ###QUICK SETUP
