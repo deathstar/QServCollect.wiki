@@ -18,7 +18,9 @@
 ###QUICK SETUP
 1 ) Download QServ by [clicking here](https://codeload.github.com/deathstar/QServCollect/zip/master) 
 
-- `git clone https://github.com/deathstar/QServCollect.git` for command line
+- `git clone https://github.com/deathstar/QServCollect.git` for command line 
+(requires git): `sudo apt-get install git-all` or http://sourceforge.net/projects/git-osx-installer/
+you can just download the zip from the website and place it on your web server if you do not wish to install git to use the command line code to download QServ.
 
 2 ) place the QServCollect-master folder on your Desktop 
 
