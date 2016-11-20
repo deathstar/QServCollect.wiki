@@ -35,6 +35,6 @@ you can just download the zip from the website and place it on your web server i
 - Press Control-C to stop, or use `top` then `kill PID` to kill a background server
 
 ###QUICKER SETUP
-If you want to just do all this in one step, make sure the QServ folder is on your desktop and named QServCollect:
+If you want to just do all this in one step, make sure the QServ folder is on your desktop and named QServCollect-master:
  
-run: `cd Desktop/QServCollect; cmake .; make; ./qserv` from terminal
+run: `cd Desktop/QServCollect-master; cmake .; make; ./qserv` from terminal
