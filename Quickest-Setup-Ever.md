@@ -6,7 +6,7 @@
 
 - xCode: Go to the App Store and download "xCode," or visit: https://developer.apple.com/xcode/download/
 - Command Line tools: run: `xcode-select --install` from Terminal after xCode is installed
-- Cmake: download a binary release for Mac OSX from https://cmake.org/download/ or run: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"; brew install cmake` from Terminal
+- Cmake: Download a binary release for Mac OSX from https://cmake.org/download/ or run: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"; brew install cmake` from Terminal
 
 **LINUX**
 
