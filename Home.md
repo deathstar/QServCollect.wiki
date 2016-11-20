@@ -23,17 +23,11 @@ Command line: `git clone https://github.com/deathstar/QServCollect`
 
 - Command Line tools: run: `xcode-select --install` from Terminal after xCode is installed
 
-- Cmake: https://cmake.org/download/
+- Cmake: https://cmake.org/download/ or `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"; brew install cmake`
 
 **LINUX**
 
-- Cmake: [https://cmake.org/download/]((download a binary client))
-
-- Sqlite: sudo apt-get install libsqlite3-dev
-
-**UBUNTU**
-
- - Cmake: [https://cmake.org/download/]((download a binary client))
+ - Cmake: [https://cmake.org/download/]((download a binary client)) or `sudo apt-get install cmake`
  - install Zlib from command line: `sudo apt-get install zlib1g-dev`
  - install compiler: `sudo apt-get install build-essential`
  - update: `sudo apt-get update`
@@ -60,6 +54,10 @@ Note: you may want to type: "chmod 777 flagruns.cfg" from command line if flagru
 "make: *** No targets specified and no makefile found.  Stop.": the cmake . command was not issued before make
 
 "library not found GeoIP": GeoIP is not installed for some reason, download http://dev.maxmind.com/geoip/legacy/geolite/
+
+"make: /usr/local/bin/cmake: Command not found
+Makefile:480: recipe for target 'cmake_check_build_system' failed
+make: *** [cmake_check_build_system] Error 127" install cmake
 
 "No such file or directory": you are changing directories into an invalid folder, make sure QServCollect is the name
 
