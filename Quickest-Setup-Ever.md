@@ -32,6 +32,8 @@ you can just download the zip from the website and place it on your web server i
 
 6 ) Run the start server command: `./qserv` for a live log, `nohup ./qserv &` for background
 
+Note: if you just use `./qserv` you will need to keep the window open to keep the server running. It is suggested that you always run `nohup ./qserv &` to keep the server up in the background and output the log to nohup.out.
+
 - Press Control-C to stop, or use `top` to get the PID of QServ then use `kill PID` to kill a background server
 
 ###QUICKER SETUP
