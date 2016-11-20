@@ -32,7 +32,7 @@ you can just download the zip from the website and place it on your web server i
 
 6 ) Run the start server command: `./qserv` for a live log, `nohup ./qserv &` for background
 
-- Press Control-C to stop, or use `top` then `kill PID` to kill a background server
+- Press Control-C to stop, or use `top` to get the PID of QServ then use `kill PID` to kill a background server
 
 ###QUICKER SETUP
 If you want to just do all this in one step, make sure the QServ folder is on your desktop and named QServCollect-master:
