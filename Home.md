@@ -57,7 +57,7 @@ Note: you may want to type: "chmod 777 flagruns.cfg" from command line if flagru
 
 "make: /usr/local/bin/cmake: Command not found
 Makefile:480: recipe for target 'cmake_check_build_system' failed
-make: *** [cmake_check_build_system] Error 127" install cmake
+make: *** [cmake_check_build_system] Error 127": install cmake
 
 "No such file or directory": you are changing directories into an invalid folder, make sure QServCollect is the name
 
