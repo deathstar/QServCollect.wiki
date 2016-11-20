@@ -33,7 +33,6 @@
 - Press Control-C to stop, or use `top` then `kill PID` to kill a background server
 
 ###QUICKER SETUP
-If you want to just do all this in one step, make sure the QServ folder is on your desktop and type:
-
-`cd Desktop/QServCollect-master; cmake .; make; ./qserv` if the name of the QServ folder is "QServCollect-master"
-`cd Desktop/QServCollect; cmake .; make; ./qserv` if the name of the QServ Folder is "QServCollect"
+If you want to just do all this in one step, make sure the QServ folder is on your desktop and named QServCollect:
+ 
+run: `cd Desktop/QServCollect; cmake .; make; ./qserv` from terminal
