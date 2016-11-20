@@ -27,10 +27,10 @@ Command line: `git clone https://github.com/deathstar/QServCollect`
 
 **LINUX**
 
- - Cmake: [https://cmake.org/download/]((download a binary client)) or `sudo apt-get install cmake`
- - install Zlib from command line: `sudo apt-get install zlib1g-dev`
- - install compiler: `sudo apt-get install build-essential`
- - update: `sudo apt-get update`
+ - Cmake: Download a binary release for Linux from [https://cmake.org/download/]((download a binary client)) or run `sudo apt-get install cmake` from Terminal
+ - install Zlib from Terminal: `sudo apt-get install zlib1g-dev`
+ - install compiler from Terminal: `sudo apt-get install build-essential`
+ - update from Terminal: `sudo apt-get update`
 
 ###Configuration
 - Configure general attributes in server-init.cfg
