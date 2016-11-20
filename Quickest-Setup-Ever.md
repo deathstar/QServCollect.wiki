@@ -1,10 +1,19 @@
 **Notice: Mac users, simply download and run [this](http://techmaster.mooo.com/download/QServ-Installer.zip) installer**
 
-###REQUIREMENTS 
-- CMake (w/ cmake for command line): https://cmake.org/download/
-- Make (should come standard with Linux/Mac OSX or xCode)
+###Requirements
 
-see the wiki homepage for detailed instructions on how to install cmake and required dependencies on mac/linux.
+**MAC OSX**
+
+- xCode: Go to the App Store and download "xCode," or visit: https://developer.apple.com/xcode/download/
+- Command Line tools: run: `xcode-select --install` from Terminal after xCode is installed
+- Cmake: download a binary release for Mac OSX from https://cmake.org/download/ or run: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"; brew install cmake` from Terminal
+
+**LINUX**
+
+ - Cmake: Download a binary release for Linux from [https://cmake.org/download/]((download a binary client)) or run `sudo apt-get install cmake` from Terminal
+ - install Zlib from Terminal: `sudo apt-get install zlib1g-dev`
+ - install compiler from Terminal: `sudo apt-get install build-essential`
+ - update from Terminal: `sudo apt-get update`
 
 ###QUICK SETUP
 1 ) Download QServ by [clicking here](https://codeload.github.com/deathstar/QServCollect/zip/master) 
@@ -26,4 +35,5 @@ see the wiki homepage for detailed instructions on how to install cmake and requ
 ###QUICKER SETUP
 If you want to just do all this in one step, make sure the QServ folder is on your desktop and type:
 
-`cd Desktop/QServCollect-master; cmake .; make; ./qserv`
+`cd Desktop/QServCollect-master; cmake .; make; ./qserv` if the name of the QServ folder is "QServCollect-master"
+`cd Desktop/QServCollect; cmake .; make; ./qserv` if the name of the QServ Folder is "QServCollect"
