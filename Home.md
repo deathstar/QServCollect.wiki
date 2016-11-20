@@ -23,7 +23,7 @@ Command line: `git clone https://github.com/deathstar/QServCollect`
 
 - Command Line tools: run: `xcode-select --install` from Terminal after xCode is installed
 
-- Cmake: https://cmake.org/download/ or run: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"; brew install cmake` from Terminal
+- Cmake: download a binary release for Mac OSX from https://cmake.org/download/ or run: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"; brew install cmake` from Terminal
 
 **LINUX**
 
