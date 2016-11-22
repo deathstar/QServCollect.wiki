@@ -10,6 +10,7 @@ This file can be found in the config folder (directory: QServCollect/config/serv
 qserv_version "15 Stable"
 
 //Sauerbraten Server
+
 serverdesc "QServ" 
 
 servermotd "Running ^f4QServ 15 Stable^f7. ^nType ^f2#help ^f7for a list of commands."
