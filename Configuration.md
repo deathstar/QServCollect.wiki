@@ -24,6 +24,7 @@ invadminpass "default"
 maxclients 32
 
 //Defaults 
+
 defaultgamespeed 100
 
 defaultmodename "insta"
