@@ -1,5 +1,4 @@
 ## QServ Server Configuration Script (server-init.cfg)
-
 This file can be found in the config folder (directory: QServCollect/config/server-init.cfg)
 
 ***
@@ -377,7 +376,7 @@ restrictdemos 0
 
 ***
 
-# QServ Authkey Configuration File (users.cfg)
+## Authkey Configuration File (users.cfg)
 This file can be found in the config folder (directory: QServCollect/config/users.cfg)
 
 ***
@@ -430,7 +429,7 @@ This file can be found in the config folder (directory: QServCollect/config/user
 
 ***
 
-# Maprotation configuration (server-init.cfg)
+## Maprotation configuration (server-init.cfg)
 
 This file can be found in the config folder (directory: QServCollect/config/server-init.cfg)
 
