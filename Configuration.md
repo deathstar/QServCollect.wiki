@@ -3,154 +3,133 @@ This file can be found in the config folder (directory: QServCollect/config/serv
 
 ***
 
-Bold items are part of the recommended configuration process, italicized items are for custom configurations and are not recommended for regular usage. The IRC Bot is in development, please keep it disabled until it is fully functional. 
+//Server Configuration Script 
+//www.github.com/deathstar/QServCollect
+qserv_version "15 Stable"
 
 //Sauerbraten Server
-
-**qserv_version** "^f4QServ 12"
-
-**serverdesc** "^f7QServ Server" 
-
-**servermotd** "Running ^f4QServ 12^f7. ^nType ^f2#help ^f7for a list of commands."
-
-**serverport** 28785
-
-**adminpass** "default" 
-
-**invadminpass** "default" 
-
-**maxclients** 40
-
-**updatemaster** 1 //Set to 0 for an "invisible" server.
+serverdesc "QServ" 
+servermotd "Running ^f4QServ 15 Stable^f7. ^nType ^f2#help ^f7for a list of commands."
+serverport 28785
+adminpass "default" 
+invadminpass "default" 
+maxclients 32
 
 //Defaults 
+defaultgamespeed 100
+defaultmodename "insta"
+defaultmap "turbine"
 
-**defaultgamespeed** 100
+//Automatically send map on connect in coop edit mode
+//Maps should be placed in QServ/packages/base in .ogz format
+//The server will send that map to the clients when they connect (with lights)
+//maps can also be uploaded using /sendmap, they will automatically download
+autosendmap 1
 
-**defaultmodename** "instactf"
+//allows passing of the flag in team game modes
+//notkdamage should be disabled to enable passflag 
+enable_passflag 1
 
-**defaultmap** "mbt12"
+//mimics insta (rifle/100 health) in edit mode 
+//allows sending of custom maps to play insta/effic on
+//play-only mode. Map rotation should be changed as well
+//requires maps to be placed in QServ/packages/base and 
+//also for the maps to be sent to the server by an admin
+instacoop 0 
+instacoop_gamelimit 600000 //match length in milliseconds
 
 //IRC Bot (In development)
-
-//Whether or not to enable the IRC (Internet Relay Chat) Bot, 1 to disable, 0 to enable
-
 //Login to IRC using /msg ircbotname #login ADMINPASSWORD
-
 //Then issue commands like /msg ircbotname #kick <cn> or /msg ircbot #clearbans
-
-**contactemail** "x90265@gmail.com" //email for when IRC is off
-
-_ircoperators_ "DeathStar, Snipy" //sets name of operators for #callops command
-
-**ircignore** 1 //1 to ignore IRC, 0 to enable (This should stay disabled)
-
-_irchost_ "irc.gamesurge.net"
-
-_ircport_ "6667"
-
-_ircchan_ "#QServ"
-
-_ircbotname_ "qservbot"
-
-_ircloginpass_ "default"
+contactemail "x90265@gmail.com" //email for when IRC is off
+ircoperators "DeathStar, Snipy" //sets name of operators for #callops command
+ircignore 1 //1 to ignore IRC, 0 to enable 
+irchost "irc.gamesurge.net"
+ircport "6667"
+ircchan "#QServ"
+ircbotname "qservbot"
+ircloginpass "default"
 
 //Enable or Disable Master (toggled by the allowmaster command)
-
 //when set to 0, allows "setmaster 1" and locked/private mastermodes (for coop-editing and such)
-
-//when set to 1, can only gain master by "auth" or admin, and doesn't allow locked/private master modes
-
+//when set to 1, can only gain master by "auth" or admin, and doesn't allow locked/private mastermodes
 //when set to 2, allows "setmaster 1" but disallows private mastermode (for public coop-editing) 
-
-//_publicserver_ 0
-
-//Bans (uncomment out to clear permanent game bans)
-
-//clearpbans
-
-//Adds pernament ban for ip with reason (can ban ranges of ips too)
-
-//addpban 127 "localhosts" // 127.0.0.0/8 is banned
-
-//addpban 192.168 "LAN"    // 192.168.0.0/16 is banned
-
-//addpban localhost "localhost"
+//publicserver 0
 
 //Auth Configuration
-
 exec "config/users.cfg"
 
 //Flagrun recording to flagruns.cfg and messages
+serverflagruns 1
 
-**serverflagruns** 1
+//Damage
+notkdamage 0 //disables teamkill damage (death)
+nodamage 0 //disables damage (death)
+
+//Timers
+clanwartimermillis 8999
+dueltimermillis 8999
+
+//Text Swearing and Spam
+sweartext ";)" //when people swear
+spammillis 1000 //interval in milliseconds between messages 
+maxspam 2 //number of lines that you can type in spammillis interval without getting blocked
 
 //Server messages sent periodically 
-
-**bannerintervolmillis** 100000 //time in milliseconds between banners
-
-**addbanner** "^f7Visit us online at: ^f1www.github.com/DeathStar/QServCollect."
-
-**addbanner** "Join us on IRC: irc.espclan.ru ^f1(#deathstar)^f7."
-
-**addbanner** "^f7Type ^f2#help ^f7for a list of commands that are available."
-
-**addbanner** "^f7Report bugs: ^f1www.github.com/DeathStar/QServCollect^f7."
-
-**addbanner** "^f7QServ ^f7is available online ^f1www.github.com/DeathStar/QServCollect^f7."
-
-**addbanner** "^f1[Tip]: ^f7Type ^f2/showclientnum 1 ^f7to list client numbers, then press tab."
-
-**addbanner** "^f1[Tip]: ^f7Use ^f2#help <name-of-command> ^f7for help with a specific command."
+bannerintervolmillis 100000 //time in milliseconds between banners
+addbanner "^f7Visit us online at: ^f1www.github.com/DeathStar/QServCollect."
+addbanner "Join us on IRC: irc.espclan.ru ^f1(#deathstar)^f7."
+addbanner "^f7Type ^f2#help ^f7for a list of commands that are available."
+addbanner "^f7Report bugs: ^f1www.github.com/DeathStar/QServCollect^f7."
+addbanner "^f7QServ ^f7is available online ^f1www.github.com/DeathStar/QServCollect^f7."
+addbanner "^f1[Tip]: ^f7Type ^f2/showclientnum 1 ^f7to list client numbers, then press tab."
+addbanner "^f1[Tip]: ^f7Use ^f2#help <name-of-command> ^f7for help with a specific command."
+addbanner "^f1[Tip]: ^f7CTF? Press R to drop the enemy flag. ^f2#forgive <cn> ^f7for teamkilling."
+addbanner "^f1[Tip]: ^f7Type ^f2/toggleconsole ^f7to toggle a larger dialog."
+addbanner "^f1[Tip]: ^f7Use ^f2#mapsucks ^f7to vote for an intermission."
+addbanner "^f1[Tip]: ^f7If you suspect someone of cheating, use ^f2#cheater <cn>."
+addbanner "^f1[Tip]: ^f7If you need to speak to an admin, use ^f2#callops."
+addbanner "^f1[Tip]: ^f7Send someone a private message: ^f2#pm <cn> <private message>."
+addbanner "^f1[Tip]: ^f7Use ^f2#whois <cn> ^f7to see where a client is from."
+addbanner "^f1[Tip]: ^f7Use ^f2#stats <cn> ^f7to see a clients statistics, or ^f2#stats ^f7to see your own."
+addbanner "^f1[Tip]: ^f7Use ^f2#me <message> ^f7to echo your name and message to everyone in the console."
 
 //Killing Spree Messages
-**spreesuicidemsg** "was doing well until he ^f6COMMITED SUICIDE!"
+spreesuicidemsg "was doing well until he ^f6COMMITED SUICIDE!"
+spreefinmsg "killing spree was ended by"
 
-**spreefinmsg** "killing spree was ended by"
-
-**addspreemsg** 2 "scored a" "DOUBLE (2X) KILL!"
-
-**addspreemsg** 3 "scored a" "TRIPLE (3X) KILL!"
-
-**addspreemsg** 5 "is on a" "KILLING SPREE (5X)!"
-
-**addspreemsg** 6 "is" "GODLIKE (6X)!"
-
-**addspreemsg** 7 "is on a" "RAMPAGE (7X)!"
-
-**addspreemsg** 8 "is on a" "BLOOD HUNT (8X)!"
+addspreemsg 5 "is on a" "KILLING SPREE (5X)!"
+addspreemsg 6 "is" "GODLIKE (6X)!"
+addspreemsg 7 "is on a" "RAMPAGE (7X)!"
+addspreemsg 8 "is on a" "BLOOD HUNT (8X)!"
+addspreemsg 9 "is" "DEADLY (9X)!"
+addspreemsg 10 "is" "UNSTOPABLE (10X)!"
+addspreemsg 15 "is" "UNBEATABLE (15X)!"
+addspreemsg 20 "is" "BEASTLY (20X)!"
+addspreemsg 25 "is on a" "KILLING MASSACRE (25X)!"
+addspreemsg 30 "is" "DOMINATING (30X)!"
+addspreemsg 40 "is" "INSANE (40X)!"
+addspreemsg 50 "is the" "CHAMPION (50X)!"
 
 //Multi-Kill Messages
-
 //Killing Spree Format: (name) is (spree)
-
 //Multi-Kill Format: (name) scored a (kill type) (number of kills)
+minmultikill 2 //minimum amount of kills for a multi-kill to happen
 
-**minmultikill** 2 //minimum amount of kills for a multi-kill to happen
-
-**defmultikillmsg** "MULTI KILL"
-
-**addmultikillmsg** 2 "DOUBLE"
-
-**addmultikillmsg** 3 "TRIPLE"
-
-**addmultikillmsg** 4 "QUADRUPLE"
+defmultikillmsg "MULTI KILL"
+addmultikillmsg 2 "DOUBLE"
+addmultikillmsg 3 "TRIPLE"
+addmultikillmsg 4 "QUADRUPLE"
 
 //Bots
-
-**serverbotlimit** 32 //Maximum number of bots a master can add - admins are unaffected by this limit - set to 0 to disallow bots
-
-**serverbotbalance** 1
+serverbotlimit 32 //Maximum number of bots a master can add - admins are unaffected by this limit - set to 0 to disallow bots
+serverbotbalance 1
 
 // Rotation lock
-
 // when 1 requires master
-
 // when 2 requires admin
-
 // when 0 allows any votes (default)
-
-**lockmaprotation** 0
+lockmaprotation 0
 
 ffamaps = [
 complex douze ot academy metl2 metl3 justice turbine hashi mbt2 fanatic_quake dock renegade curvy_castle nmp8 tartech aard3c
@@ -158,134 +137,106 @@ skrdm1 bvdm_01 outpost park tumwalk industry injustice mbt10 curvedm kalking1 ho
 frozen memento neondevastation alloy ruine DM_BS1 shinmei1 osiris sdm1 powerplant oasis metl4 ruby shindou dune gubo teahupoo
 rm5 depot masdm orbe torment legazzo fury mbt9 refuge shadowed dirtndust force killfactory moonlite castle_trap orion ogrosupply
 nucleus elegy shiva arbana simplicity pitch_black duel7 suburb roughinery stemple tejen pgdm deathtek hades corruption paradigm lostinspace
-sauerstruck phosgene neonpanic akaritori konkuri-to katrez_d oddworld guacamole wake5 frostbyte thor aqueducts ksauer1 kmap5 thetowers darkdeath idcd
+sauerstruck phosgene neonpanic akaritori konkuri-to katrez_d oddworld guacamole wake5 frostbyte thor aqueducts ksauer1 kmap5 thetowers darkdeath wdcd
 ]
-
 capturemaps = [
 urban_c nevil_c fb_capture collusion c_valley lostinspace fc3 face-capture nmp4 nmp8 hallo tempest monastery alithia hades fc4 relic
 fc5 paradigm corruption asteroids ogrosupply reissen akroseum turbulence frostbyte c_egypt caribbean dust2 campo dirtndust damnation arabic spcr
 nucleus evilness subterra snapper_rocks kopenhagen asgard mbt12 cwcastle nitro suburb haste valhalla abbey venice mercury core_transfer hidden 
-forge eternal_valley tortuga core_refuge infamy capture_night river_c serenity xenon nmp9 ph-capture killcore3 twinforts duomo donna
+forge eternal_valley tortuga core_refuge infamy capture_night river_c serenity xenon nmp9 ph-capture killcore3 twinforts duomo donya
 ]
-
 ctfmaps = [
 hallo flagstone tempest siberia reissen tejen shipwreck authentic urban_c bt_falls valhalla garden mbt1 autumn akroseum face-capture dust2
 mach2 evilness turbulence l_ctf twinforts berlin_wall mbt12 europium abbey redemption damnation forge campo nitro infamy catch22 subterra
 forgotten nucleus bad_moon snapper_rocks haste spcr asgard mill capture_night arbana hidden eternal_valley mercury kopenhagen tortuga mbt4 core_refuge core_transfer 
 desecration recovery wdcd suburb xenon sacrifice
 ]
-
 spmaprot = [
 mpsp6a mpsp6b mpsp6c mpsp9a mpsp9b mpsp9c mpsp10 lost level9
 ]
 
 maprotationreset
-
-**maprotation** "*" $ffamaps
-
-**maprotation** "?capture ?hold" $capturemaps
-
-**maprotation** "?ctf ?protect ?collect" $ctfmaps
-
-**maprotation** "SP" $spmaprot
-
-**maprotation** "DMSP" $ffamaps
+maprotation "*" $ffamaps
+maprotation "?capture ?hold" $capturemaps
+maprotation "?ctf ?protect ?collect" $ctfmaps
+maprotation "SP" $spmaprot
+maprotation "DMSP" $ffamaps
 
 //Teamkills
-
-**maxteamkills** 7
-
+maxteamkills 7
 teamkillkickreset
+teamkillkick "*" 7 30 //kicks for +7 teamkills for 30 minutes
+teamkillkick "?capture" 10 30
 
-**teamkillkick** "*" 7 30 //kicks for +7 teamkills for 30 minutes
-
-**teamkillkick** "?capture" 10 30
-
-//Text Swearing and Spam
-
-**sweartext** ";)" //when people swear
-
-**spammillis** 1000 //interval in milliseconds between messages 
-
-**maxspam** 2 //number of lines that you can type in spammillis interval without getting blocked
-
-//Custom Server IP Address
-
-//Useful for dynamic DNS/static IP applications
-
-//_serverip_ N.N.N.N 
-
-//Server Password Protection
-
-//generally unnecessary unless you really don't want anyone connecting to your server
-
-//Enabling this option requires clients to use "/connect IP PORT SERVERPASS" to connect
-
-//_serverpass_ ""
-
-//Enables or disables the "client disconnected because: reason" message on the server (will still output to console)
-
-**serverdisconnectmsg** 1
-
-//Enables or disables the "client detected" message to masters/admins
-
-**serverconnectmsg** 1
-    
-//Greets a client with their name in MOTD, 0 to disable (enabled be default)
-
-**welcomewithname** 1 
-
-//Server bans (notice this will is not clear bans)
-
-**clearbansonempty** 0 //will clear server bans when the server is empty
-
-//Ping
-
-**pingwarncustommsg** "lagspike - your ping is high"
-
-**maxpingwarn** 500 //maximum ping before warning
-
-//Mapsucks Vote
-
-**votestopassmapsucks** 3 //minimum number of votes to pass a mapsucks intermission
-
-//Restrictions (pause/speed/demos)
-
-//controls whether admin privs are necessary to pause a game
-
-//when 1 requires admin (default)
-
-//when 0 only requires master
-
-**restrictpausegame** 0
-
-//controls whether admin privs are necessary to set game speed
-
-//when 1 requires admin (default)
-
-//when 0 only requires master
-
-**restrictgamespeed** 0
-
-//Automatically record demos every map change 
-
-**autodemo** 1 //(enabled by default)
-
-//controls whether admin privs are necessary to record a demo
-
-//when 1 requires admin (default)
-
-//when 0 only requires master
-
-**restrictdemos** 0
+//Automatic demo recording for every match on mapchange
+autodemo 1 //enabled by default
 
 //maximum number of demos the server will store
-
-//_maxdemos_ 5
+maxdemos 10
 
 //maximum size a demo is allowed to grow to in megabytes
+//maxdemosize 16
 
-//_maxdemosize_ 16
+//Custom Server IP Address
+//Useful for dynamic DNS/static IP applications
+//serverip N.N.N.N 
+
+//Secret server (always-private server)
+//Set to 0 for an invisible server (won't show up on list)
+updatemaster 1 
+
+//Server Password Protection
+//generally unnecessary unless you really don't want anyone connecting to your server
+//Enabling this option requires clients to use "/connect IP PORT SERVERPASS" to connect
+//serverpass ""
+
+//Enables or disables the "client disconnected because: reason" message on the server (will still output to console)
+serverdisconnectmsg 1 //enabled by default
+
+//Enables or disables the "client detected" message to masters/admins
+serverconnectmsg 1
+    
+//Greets a client with their name in MOTD, 0 to disable (enabled be default)
+welcomewithname 1 
+
+//Server bans (notice this will is not clear gbans)
+clearbansonempty 0 //will clear server bans when the server is empty
+
+//Ping
+//this should be changed to 2000 if the autosendmap feature is enabled
+pingwarncustommsg "A little lagspike was detected, we just wanted to let you know."
+maxpingwarn 1500 //maximum ping before warning
+
+//Mapsucks Vote
+votestopassmapsucks 3 //minimum number of votes to pass a mapsucks intermission
+
+//Restrictions (pause/speed/demos)
+//controls whether admin privs are necessary to pause a game
+//when 1 requires admin (default)
+//when 0 only requires master
+restrictpausegame 1
+
+//controls whether admin privs are necessary to set game speed
+//when 1 requires admin (default)
+//when 0 only requires master
+restrictgamespeed 1
+
+//controls whether admin privs are necessary to record a demo
+//when 1 requires admin 
+//when 0 only requires master (default)
+restrictdemos 0
+
+//Color codes for everything! 		
+//^f0: Green
+//^f1: Blue
+//^f2: Yellow
+//^f3: Red
+//^f4: Grey
+//^f5: Purple
+//^f6: Orange
+//^f7: White
+//^f8: White
+//^f9: White
 
 ***
 
@@ -302,39 +253,35 @@ This file can be found in the config folder (directory: QServCollect/config/user
 
 **adduser** pisto QServ -936ce9650134618835a21f846f1b055a289e113b83b9292e a
 
-//Instructions:
+//(generating the keys)
+//Use the provided genauthkey software (QServ/genauthkey)
+//or use the provided /genauthkey -r command in Cube 2
+//Open terminal and use commands: cd QServ/genauthkey; make; ./genauthkey -r 
+//This will generate a public and private key pair
+//Use the public key from that pair set in this file above
 
-//[FOR THIS FILE]
-
-//Use the provided genauthkey software (QServ/config/genauthkey),
-
-//or use the provided /genauthkey -r command in Cube 2. 
-
-//Open terminal and use commands: cd QServ/config/genauthkey; make; ./genauthkey -r 
-
-//This will generate a public and private key pair.
-
-//Use the public key from that pair set in this file below
-
-//(ADDING USERS)
-
+//(adding public key in users.cfg)
 //Add users with the following format: adduser NAME, DOMAIN, PUBLIC KEY, PRIV (a=ADMIN, m=MASTER) 
-
-//**adduser** NAME DOMAIN +PUBLIC-KEY-GOES-HERE a
-
+//adduser NAME DOMAIN +PUBLIC-KEY-GOES-HERE a
 //Then, set the auth domain with serverauth "DOMAIN". 
 
-//[FOR YOUR CLIENT-SIDE FILE]
-
-//(ADDING PRIVATE KEY)
-
+//(adding private key in autoexec.cfg)
 //Add the following commented line with format: authkey "NAME" "PRIVATE KEY" "DOMAIN"
-
 //in YOUR autoexec.cfg (gamedata/autoexec.cfg) file. You may need to create the autoexec.cfg file.
+//authkey "NAME" "PRIVATE-KEY-GOES-HERE" "DOMAIN"
 
-//_authkey_ "NAME" "PRIVATE-KEY-GOES-HERE" "DOMAIN"
+//(claiming auth once its done)
+//if your server is already running, use #syncauth
+//you will not need to restart to add the authkeys
+//you can also add authkeys to the server using #addkey
+//to claim auth on the server, use /auth DOMAIN
 
-//To claim admin/master, use /auth DOMAIN
+***
+
+# QServ Maprotation configuration (server-init.cfg)
+This file can be found in the config folder (directory: QServCollect/config/server-init.cfg)
+
+***
 
 The maprotation is controlled by maprotation rules, a rule can look like this:
 
@@ -375,3 +322,14 @@ Here are some example rules:
     maprotation "?ffa ?insta ?effic ?tac" $ffamaps
     maprotation "?ctf ?hold ?protect" $ctfmaps
     maprotation "?regencapture ?capture" $capturemaps
+
+*Rule(s) for an Instacoop Server (Allows instacoop with locked rotation on listed maps)*
+_You should store the mapname1.ogz and mapname2.ogz maps in QServCollect/packages/base_
+
+    instacoopmaps = [
+        mapname1 mapname2
+    ]
+
+    lockmaprotation 2
+    maprotationreset
+    maprotation "?coop" $instacoopmaps
