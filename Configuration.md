@@ -1,10 +1,13 @@
 # QServ Server Configuration Script (server-init.cfg)
+
 This file can be found in the config folder (directory: QServCollect/config/server-init.cfg)
 
 ***
 
 //Server Configuration Script 
+
 //www.github.com/deathstar/QServCollect
+
 qserv_version "15 Stable"
 
 //Sauerbraten Server
