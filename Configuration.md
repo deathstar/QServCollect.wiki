@@ -430,7 +430,7 @@ This file can be found in the config folder (directory: QServCollect/config/user
 
 ***
 
-# QServ Maprotation configuration (server-init.cfg)
+# Maprotation configuration (server-init.cfg)
 
 This file can be found in the config folder (directory: QServCollect/config/server-init.cfg)
 
