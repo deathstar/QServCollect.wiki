@@ -28,13 +28,24 @@
 * help
 * cheater
 * mapsucks
-* gban
-* cleargbans
+* ban
+* clearipbans
 * teampersist
 * invadmin
 * allowmaster
 * kill
 * rename
+* addkey
+* reloadconfig
+* syncauth
+* smartbot 
+* cw
+* duel
+* coopgamelimit 
+* listmaps 
+* savemap
+* loadmap
+* autosendmap 
 
 ## Upcoming
 * tournament - start a tournament on mode/map with a message
