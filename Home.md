@@ -35,8 +35,8 @@ Command line: `git clone https://github.com/deathstar/QServCollect`
 ###Configuration
 - Configure general attributes in server-init.cfg
 - Configure authkeys in users.cfg
-- Flagruns are stored in flagruns.cfg, use "chmod 777 flagruns.cfg" to enable storage
-- Maps are stored in packages/base, use "chmod 777 packages/base" to enable server-storage
+- Flagruns are stored in flagruns.cfg, use "chmod 777 flagruns.cfg" to enable saved flagruns
+- Maps are stored in packages/base, use "chmod 777 packages/base" to enable server-side map saving
 
 
 ###Quick setup
