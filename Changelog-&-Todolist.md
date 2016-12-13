@@ -61,11 +61,11 @@ CHANGELOG
 - info command tells client connect time
 - multikillmsg fix  
 - forced getmap function for server-init or command possibility in init with mapname 
+- pm command int in front of message fix
 
 TODO
 - fix instacoop sending different maps to different clients
 - votedmapsucks carries on reconnect 
-- pm command int in front of message fix
 - mute/editmute carry on reconnect
 - name reservation, account creation 
 - intermission map voting 
