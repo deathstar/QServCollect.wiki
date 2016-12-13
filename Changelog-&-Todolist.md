@@ -55,16 +55,21 @@ CHANGELOG
 - banlist fixed and optimized 
 - you can hide and disable the annoying "client disconnect because: ip is banned" message, use serverdisconnectmsg 0 in server-init.cfg 
 - give github collaboration access to helpful people
+- list ip bans 
+- ipban
+- pban
+- info command tells client connect time
+- multikillmsg fix  
+- forced getmap function for server-init or command possibility in init with mapname 
 
 TODO
-- list ip bans 
-- mute/editmute carry on reconnect, fix togglelockspec, votedmapsucks carry on recon
-- eihruls ipban 
-- info command tells client connect time 
+- fix instacoop sending different maps to different clients
+- votedmapsucks carries on reconnect 
+- pm command int in front of message fix
+- mute/editmute carry on reconnect
 - name reservation, account creation 
 - intermission map voting 
 - global player rankings
-- multikillmsg fix 
 - custom racemode addition 
 - zombie mode addition 
 - new modes
@@ -85,13 +90,8 @@ TODO
 - dos protection from ENET send packets
 - name instead of cn
 - local time by GeoIP loc
-- banlist w/ options and time (forcespec/forcemute/noconnect)
-- sql lite implementation for online stats and bandits
-- intermission map vote
-- cubescript integration
-- forced getmap function for server-init or command possibility in init with mapname 
-- info command tells how long client has been connected for 
-- default mode setting, default map, mode rotation (make sure it doesn't cause problems)
+- sql lite implementation for online stats and banlist
+- cubescript integration with exec
 
 Suggestions?
 - [report a bug/leave a suggestion](https://github.com/deathstar/QServCollect/issues)
