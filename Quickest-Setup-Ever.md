@@ -22,9 +22,9 @@
 (requires git): `sudo apt-get install git-all` or http://sourceforge.net/projects/git-osx-installer/
 you can just download the zip from the website and place it on your web server if you do not wish to install git to use the command line code to download QServ.
 
-2 ) place the QServCollect folder on your Desktop and make sure it's named accordingly 
+2 ) place the QServCollect folder wherever you'd like. 
 
-3 ) Open command line and type: `cd /path/to/QServCollect` usually cd /Desktop/QServCollect
+3 ) Open command line and type: `cd /path/to/QServCollect` 
 
 4 ) Run the cmake command (or select the QServCollect folder from the CMake GUI): `cmake .`
 
