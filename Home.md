@@ -37,7 +37,7 @@ you can just download the zip from the website and place it on your web server i
 **WINDOWS**
 
 - Download and install this version: https://github.com/DragonSlayer87/QServWindows
-* Special thanks to BudSpencer for the Windows Port *
+- Special thanks to BudSpencer for the Windows Port 
 
 ###Configuration
 - Configure general attributes in server-init.cfg
