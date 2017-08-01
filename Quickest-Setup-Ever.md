@@ -15,6 +15,11 @@
  - install compiler from Terminal: `sudo apt-get install build-essential`
  - update from Terminal: `sudo apt-get update`
 
+**WINDOWS**
+
+- Download and install this version: https://github.com/DragonSlayer87/QServWindows
+- Special thanks to BudSpencer for the Windows Port 
+
 ###QUICK SETUP
 1 ) Download QServ by [clicking here](https://codeload.github.com/deathstar/QServCollect/zip/master) 
 
