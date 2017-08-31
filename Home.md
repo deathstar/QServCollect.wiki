@@ -3,10 +3,10 @@ QServ is smaller than all other Cube: 2 Sauerbraten server mods with GeoIP & zli
 
 if you still need help, email: gscottmalibu@gmail.com, or join #QServ @ irc.gamesurge.net.
 
-###Overview
+## Overview
 QServ is a standalone server modification for Cube 2: Sauerbraten. It is completely compatible with Mac OSX and Linux. All of the server commands are written strictly in C++ 11 and C for compatibility and optimization, to update the code of the engine and remain mean, clean and capable. All of the commands are separated into a separate QCom.cpp file for optimization, ease of upgradability with Sauerbraten versioning, and organization. There is an advanced command handling system with little load on N_TEXT and the server. It is very simple to create your own command. Simply add a command in QCom.cpp and add it to the header QCom.h, QServ does the rest. The command handler has argument handling, safety checking, and much more. Tests have shown that QServ uses less than approximately 1% of your CPU. Also, there is absolutely no latency on home connections (0 ping). This is because the mod has stayed up to date with eihrul's latest changes to the Sauerbraten engine without causing bugs. The IRC bot can be enabled or disabled in the server-init.cfg with the ircignore command. Notable features are the smartbot IRC bot and #smartbot command which allow weather results by city, calculator results, dictionary results, translation, linking and much more. More notable features that set QServ apart from all of the other mods are its longshot and up close kill detection, its very small size, ease of use, and small memory usage. QServ does not use databases to store information to keep it super fast.
 
-###Download
+## Download
 Github offers a zip (link below) or you can git clone the repository from the command line
 
 Direct Download link: https://codeload.github.com/deathstar/QServCollect/zip/master
@@ -17,7 +17,7 @@ you can just download the zip from the website and place it on your web server i
 
 **Mac Users, simply download and run [this installer](http://techmaster.mooo.com/download/QServ-Installer.zip) to download and install QServ.**
 
-###Requirements
+## Requirements
 
 **MAC OSX**
 
@@ -39,14 +39,14 @@ you can just download the zip from the website and place it on your web server i
 - Download and install this version: https://github.com/DragonSlayer87/QServWindows
 - Special thanks to BudSpencer for the Windows Port 
 
-###Configuration
+## Configuration
 - Configure general attributes in server-init.cfg
 - Configure authkeys in users.cfg
 - Flagruns are stored in flagruns.cfg, use "chmod 777 flagruns.cfg" to enable saved flagruns
 - Maps are stored in packages/base, use "chmod 777 packages/base" to enable server-side map saving
 
 
-###Quick setup
+## Quick setup
 - download QServ from https://codeload.github.com/deathstar/QServCollect/zip/master
 - place the QServCollect folder on your Desktop
 - change directories into it: `cd Desktop/QServCollect`
@@ -55,7 +55,7 @@ you can just download the zip from the website and place it on your web server i
 - Run the start server command: `./qserv` or `nohup ./qserv &` for a background server
 - Press Control-C to stop, or use `top` then `kill PID` to kill a background server
 
-###Troubleshooting
+## Troubleshooting
 
 "command not found: cmake .": cmake is not installed, see below 
 
