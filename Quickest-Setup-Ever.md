@@ -1,6 +1,6 @@
 **Notice: Mac users, simply download and run [this](http://techmaster.mooo.com/download/QServ-Installer.zip) installer**
 
-###Requirements
+## Requirements
 
 **MAC OSX**
 
@@ -20,7 +20,7 @@
 - Download and install this version: https://github.com/DragonSlayer87/QServWindows
 - Special thanks to BudSpencer for the Windows Port 
 
-###QUICK SETUP
+## QUICK SETUP
 1 ) Download QServ by [clicking here](https://codeload.github.com/deathstar/QServCollect/zip/master) 
 
 - `git clone https://github.com/deathstar/QServCollect.git` for command line 
@@ -41,7 +41,7 @@ Note: if you just use `./qserv` you will need to keep the window open to keep th
 
 - Press Control-C to stop, or use `top` to get the PID of QServ then use `kill PID` to kill a background server
 
-###QUICKER SETUP
+## QUICKER SETUP
 If you want to just do all this in one step, make sure the QServ folder is on your desktop and named QServCollect:
  
 run: `cd Desktop/QServCollect; cmake .; make; ./qserv` from terminal
