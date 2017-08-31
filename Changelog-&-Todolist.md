@@ -1,4 +1,4 @@
-CHANGELOG
+## Changelog
 - GeoIP updated to exclude region numbers
 - GeoIP now gives more accurate location 
 - ping warn number increased to 1500
@@ -63,7 +63,7 @@ CHANGELOG
 - forced getmap function for server-init or command possibility in init with mapname 
 - pm command int in front of message fix
 
-TODO
+## Todolist
 - fix instacoop sending different maps to different clients
 - votedmapsucks carries on reconnect 
 - mute/editmute carry on reconnect
