@@ -8,7 +8,7 @@ Remember to handle invalid command input with `sendf(CMD_SENDER, 1, "ris", N_SER
     
     QSERV_CALLBACK callback(p) {
         
-        //command actions here
+        //command action(s)
   
     }
 
