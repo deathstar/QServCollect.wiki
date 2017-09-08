@@ -28,8 +28,10 @@
 * help
 * cheater
 * mapsucks
+* listkickbans
 * ban
-* clearipbans
+* unkickban
+* clearpbans
 * teampersist
 * invadmin
 * allowmaster
