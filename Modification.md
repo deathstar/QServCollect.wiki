@@ -1,5 +1,5 @@
 # Changing gameplay
-weapons, ammo, fire rate, health and armor for different modes can be modified in fpsgame/game.h
+weapons, ammo, fire rate, health and armor for different modes can be modified in fpsgame/game.h. Recompile and test your work!
 
 ### in file fpsgame/game.h on line 457 
 
