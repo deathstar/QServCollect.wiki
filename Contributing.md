@@ -1,4 +1,4 @@
-# How-to help
+# ![](https://cdn0.iconfinder.com/data/icons/HDRV/32/Grey_Server_B.png) How to help
 If you know what you're doing with c++, ask me for access to the repo, I will most likely make a branch but if you really know what you are doing you can push to master. If you are a known developer in the Sauerbraten community, you might already have access to this repo. Please make a branch and add what you like. All help is greatly appreciated. [Here is a list of the issues](https://github.com/deathstar/QServCollect/issues)
 
 # A big issue to debug
