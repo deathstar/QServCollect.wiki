@@ -1,4 +1,4 @@
-# Changing gameplay
+# ![](https://cdn0.iconfinder.com/data/icons/HDRV/32/Grey_Server_B.png) Changing gameplay
 weapons, ammo, fire rate, health and armor for different modes can be modified in fpsgame/game.h. Recompile and test your work, things don't always turn out as they should.
 
 ### in file fpsgame/game.h on line 457 
