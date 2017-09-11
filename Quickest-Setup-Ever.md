@@ -1,3 +1,5 @@
+# ![](https://cdn0.iconfinder.com/data/icons/HDRV/32/Grey_Server_B.png) Getting started
+
 **Notice: Mac users, simply download and run [this](http://techmaster.mooo.com/download/QServ-Installer.zip) installer**
 
 ## Requirements
