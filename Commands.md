@@ -1,6 +1,4 @@
-# ![](https://cdn0.iconfinder.com/data/icons/HDRV/32/Grey_Server_B.png) Commands
-
-## Current 
+# ![](https://cdn0.iconfinder.com/data/icons/HDRV/32/Grey_Server_B.png) Current
 
 [View commands in code (live)](https://github.com/deathstar/QServCollect/blob/master/mod/QCom.h)
 
