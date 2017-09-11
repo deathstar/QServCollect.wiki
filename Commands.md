@@ -49,11 +49,11 @@
 * loadmap
 * autosendmap 
 
-## Upcoming
+# Upcoming
 * owords - add to offensive words list
 * olangfilter - turn on/off the offensive language filter
 * login - login to an account with stored stats 
 * and many more…
 
-Suggestions?
+# Suggestions?
 - [report a bug/leave a suggestion](https://github.com/deathstar/QServCollect/issues)
