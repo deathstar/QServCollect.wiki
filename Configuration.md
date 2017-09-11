@@ -1,4 +1,4 @@
-## QServ Server Configuration Script (server-init.cfg)
+# ![](https://cdn0.iconfinder.com/data/icons/HDRV/32/Grey_Server_B.png)  QServ Server Configuration Script (server-init.cfg)
 This file can be found in the config folder (directory: QServCollect/config/server-init.cfg)
 
 ***
