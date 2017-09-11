@@ -1,5 +1,7 @@
 QServ is smaller than all other Cube: 2 Sauerbraten server mods with GeoIP & zlib libraries included. It is meant to be super easy to download and install. An install can take less than a couple minutes. I'm always willing to help. Drop me a line and i'll even set up a server for you.
 
+(Instructional video on how to install QServ)[http://techmaster.mooo.com/download/howto_install_qserv.mp4]
+
 if you still need help, email: gscottmalibu@gmail.com, or join #QServ @ irc.gamesurge.net.
 
 ## Overview
