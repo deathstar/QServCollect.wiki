@@ -63,7 +63,7 @@
 - forced getmap function for server-init or command possibility in init with mapname 
 - pm command int in front of message fix
 
-## Todolist
+# Todolist
 - fix instacoop sending different maps to different clients
 - votedmapsucks carries on reconnect 
 - mute/editmute carry on reconnect
