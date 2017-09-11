@@ -1,4 +1,5 @@
-##CUSTOM QSERV TERMINAL COMMANDS
+# ![](https://cdn0.iconfinder.com/data/icons/HDRV/32/Grey_Server_B.png) About
+These commands are not necessary, but make it easier to compile and start QServ faster.
 
 1) Open your terminal (Applications/Utilities/Terminal)
 
