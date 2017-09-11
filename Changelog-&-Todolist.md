@@ -1,4 +1,4 @@
-## Changelog
+# ![](https://cdn0.iconfinder.com/data/icons/HDRV/32/Grey_Server_B.png) Changelog
 - GeoIP updated to exclude region numbers
 - GeoIP now gives more accurate location 
 - ping warn number increased to 1500
