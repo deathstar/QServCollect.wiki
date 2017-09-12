@@ -62,6 +62,8 @@
 - multikillmsg fix  
 - forced getmap function for server-init or command possibility in init with mapname 
 - pm command int in front of message fix
+- delgban
+- pass the flag mode
 
 # Todolist
 - fix instacoop sending different maps to different clients
@@ -81,7 +83,6 @@
 - allow variable modification for snow, map and skybox changes for root
 - allow modification of maxhealth and maxammo for root
 - stop server gracefully command for root user
-- delgban command for root
 - graceful restart command for root
 - debug enabled calling for root 
 - setmaxhealth/ammo 
@@ -92,6 +93,7 @@
 - local time by GeoIP loc
 - sql lite implementation for online stats and banlist
 - cubescript integration with exec
+- merge hulk mode into official release with a toggle switch after debugging
 
 Suggestions?
 - [report a bug/leave a suggestion](https://github.com/deathstar/QServCollect/issues)
