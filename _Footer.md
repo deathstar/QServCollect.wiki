@@ -1,1 +1,1 @@
-© 2016 George "DeathStar" Scott
+© 2018 George "DeathStar" Scott
