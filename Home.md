@@ -49,7 +49,7 @@ You can simply use the included precompiled executables in the QServCollect-mast
 - Configure general attributes in server-init.cfg
 - Configure authkeys in users.cfg
 - Flagruns are stored in flagruns.cfg, use "chmod 777 flagruns.cfg" to enable saved flagruns
-- Maps are stored in packages/base, use "chmod 777 packages/base" to enable server-side map saving
+- Maps are stored in packages/base, create the packages/base folder set in the QServ root directory (QServCollect-master) and then use "chmod 777 packages/base" to enable server-side map saving
 
 
 ## Quick setup
