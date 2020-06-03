@@ -18,7 +18,7 @@ Command line: `git clone https://github.com/deathstar/QServCollect.git`
 you can just download the zip from the website and place it on your web server if you do not wish to install git to use the command line code to download QServ.
 
 ## Run the server
-You can simply use the included precompiled executables in the QServCollect-master/bins folder. please move the qserv osx or qserv linux executable into the root QServCollect-master folder and rename them qserv, then run them so QServ can properly access all the files. If the x64 executables are not compatible with your system (for example, if you have a 32 bit operating system), then please compile QServ yourself and create your own executable by following the steps below:
+You can simply use the included precompiled executables in the QServCollect-master/bins folder. please move the qserv osx or qserv linux (according to if you're on mac osx or linux) executable into the root QServCollect-master folder and rename it qserv, then run the server executable by executing ./qserv. If the x64 executables are not compatible with your system (for example, if you have a 32 bit operating system), then please compile QServ yourself and create your own executable by following the steps below:
 
 **Mac Users, simply download and run [this installer](http://techmaster.mooo.com/download/QServ-Installer.zip) to download and install QServ (if the executable included in bins doesn't work).**
 
